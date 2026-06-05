@@ -4,7 +4,7 @@
 
 ## 규칙
 
-- 게임 시간은 30초, 45초, 1분 중 선택할 수 있습니다.
+- 게임 시간은 10초 또는 13초 중 선택할 수 있습니다.
 - 두더지를 놓칠 때마다 하트가 하나씩 깨집니다.
 - 한 판의 하트는 5개입니다.
 - 제한 시간 안에 두더지 5마리를 잡으면 이용자 승리입니다.
@@ -18,7 +18,7 @@
 
 `firebase-config.js`의 `firebaseConfig` 값을 Firebase 콘솔에서 복사한 웹 앱 설정으로 교체하세요.
 
-게임이 끝나면 Firestore의 `moleGameResults` 컬렉션에 결과가 저장됩니다. Firebase를 아직 연결하지 않은 상태에서는 저장만 건너뛰고 게임은 정상 동작합니다.
+게임이 끝나면 Firebase Realtime Database의 `moleGameResults` 경로에 결과가 저장됩니다. Firebase를 아직 연결하지 않은 상태에서는 저장만 건너뛰고 게임은 정상 동작합니다.
 
 ## Vercel 배포
 

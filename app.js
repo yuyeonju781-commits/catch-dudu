@@ -98,8 +98,8 @@ function pickNextHole() {
       return;
     }
 
-    moleTimer = setTimeout(pickNextHole, 380);
-  }, 1250);
+    moleTimer = setTimeout(pickNextHole, 220);
+  }, 850);
 }
 
 function catchMole(index) {
@@ -117,7 +117,7 @@ function catchMole(index) {
     return;
   }
 
-  moleTimer = setTimeout(pickNextHole, 320);
+  moleTimer = setTimeout(pickNextHole, 180);
 }
 
 async function finishGame(playerWon, reason) {
