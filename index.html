@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>두더지 잡기</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="status-bar" aria-label="게임 상태">
+        <div class="stat">
+          <span class="label">남은 시간</span>
+          <strong id="timeLeft">45</strong>
+        </div>
+        <div class="stat">
+          <span class="label">잡은 두더지</span>
+          <strong><span id="score">0</span>/5</strong>
+        </div>
+        <div class="hearts" id="hearts" aria-label="남은 하트 5개"></div>
+      </section>
+
+      <section class="arena" aria-label="두더지 잡기 게임판">
+        <div class="skyline" aria-hidden="true"></div>
+        <div class="board" id="board"></div>
+      </section>
+
+      <section class="controls" aria-label="게임 조작">
+        <button class="icon-button" id="startButton" type="button" title="게임 시작">
+          <span aria-hidden="true">▶</span>
+        </button>
+        <label class="duration-control">
+          <span>시간</span>
+          <select id="durationSelect">
+            <option value="30">30초</option>
+            <option value="45" selected>45초</option>
+            <option value="60">1분</option>
+          </select>
+        </label>
+        <button class="icon-button secondary" id="resetButton" type="button" title="다시 시작">
+          <span aria-hidden="true">↻</span>
+        </button>
+      </section>
+
+      <dialog class="result-dialog" id="resultDialog">
+        <form method="dialog">
+          <h1 id="resultTitle">게임 시작</h1>
+          <p id="resultMessage">제한 시간 안에 두더지 5마리를 잡아보세요.</p>
+          <button class="primary-action" id="dialogAction" value="start">시작</button>
+        </form>
+      </dialog>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
